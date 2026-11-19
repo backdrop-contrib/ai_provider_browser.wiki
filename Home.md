@@ -1,3 +1,5 @@
+## AI Provider Browser
+
 Run AI prompts, translation, and summarization in the visitor’s browser. Useful for interactive features when the browser and device provide the required built-in AI APIs.
 
 ## Set up Backdrop
